@@ -1,0 +1,5 @@
+discord.py==2.4.0
+python-dotenv==1.0.1
+yfinance==0.2.54
+matplotlib==3.10.0
+pandas==2.2.3
